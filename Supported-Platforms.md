@@ -83,18 +83,18 @@ The latest FreeBSD release is a primary platform. The previous release is suppor
 
 ## macOS
 
-The last version of macOS is a primary platform, assuming the latest version of Xcode is installed (or GCC through Homebrew). The previous versions are supported platforms onyl for as long as they are maintained upstream. Only autotools builds are tested and actively maintained. Apple Silicon builds are currently untested.
+The last version of macOS is a primary platform, assuming the latest version of Xcode is installed (or GCC through Homebrew). The previous versions are supported platforms only for as long as they are maintained upstream. Only autotools builds are tested and actively maintained. Apple Silicon builds are currently untested.
 
-| System                     | Support Status | Primary platform until   | Supported until                  |
-| -------------------------- | -------------- | ------------------------ | -------------------------------- |
-| macOS 13 Ventura (x86_64)  | *unknown*      |                          |                                  |
-| macOS 13 Ventura (aarch64) | *unknown*      |                          |                                  |
-| macOS 12 Monterey (x86_64) | **primary**    | release of version 13    | release of version 15 (expected) |
-| macOS 12 Monterey (aarch64)| *unknown*      |                          |                                  |
-| macOS 11 Big Sur (x86_64)  | supported      |                          | release of version 14 (expected) |
-| macOS 11 Big Sur (aarch64) | *unknown*      |                          |                                  |
-| macOS 10.15 Catalina       | supported      |                          | release of version 13 (expected) |
-| macOS 10.14 Mojave         | *unsupported*  |                          |                                  |
+| System                      | Support Status | Primary platform until   | Supported until                   |
+| --------------------------- | -------------- | ------------------------ | --------------------------------- |
+| macOS 14 Sonoma (x86_64)    | **primary**    | release of version 15    | release of version 17 (estimated) |
+| macOS 14 Sonoma (aarch64)   | *unknown*      |                          |                                   |
+| macOS 13 Ventura (x86_64)   | supported      |                          | release of version 16 (estimated) |
+| macOS 13 Ventura (aarch64)  | *unknown*      |                          |                                   |
+| macOS 12 Monterey (x86_64)  | supported      |                          | release of version 15 (estimated) |
+| macOS 12 Monterey (aarch64) | *unknown*      |                          |                                   |
+| macOS 11 Big Sur (x86_64)   | *unsupported*  |                          |                                   |
+| macOS 11 Big Sur (aarch64)  | *unsupported*  |                          |                                   |
 
 ## OpenBSD
 
