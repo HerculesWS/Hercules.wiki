@@ -131,13 +131,14 @@ The latest NetBSD release is supported, but it isn't a primary platform.
 | NetBSD 9.1  | *unsupported*  |                        |                         |
 | NetBSD 9.0  | *unsupported*  |                        |                         |
 
-## Raspbian
+## Raspbian / Raspberry Pi OS
 
 Hercules runs on the Raspberry Pi, and was tested on Raspberry Pi OS. The latest release is a supported platform.
 
 | System                      | Support Status | Primary platform until | Supported until       |
 | --------------------------- | -------------- | ---------------------- | --------------------- |
-| Raspberry Pi OS 11 Bullseye | supported      |                        | release of version 12 |
+| Raspberry Pi OS 12 Bookworm | supported      |                        | release of version 13 |
+| Raspberry Pi OS 11 Bullseye | *unsupported*  |                        |                       |
 | Raspberry Pi OS 10 Buster   | *unsupported*  |                        |                       |
 | Raspbian 9 Stretch          | *unsupported*  |                        |                       |
 
