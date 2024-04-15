@@ -102,7 +102,11 @@ The latest OpenBSD release is supported, but it isn't a primary platform.
 
 | System      | Support Status | Primary platform until | Supported until        |
 | ----------- | -------------- | ---------------------- | ---------------------- |
-| OpenBSD 7.1 | supported      |                        | release of version 7.2 |
+| OpenBSD 7.5 | supported      |                        | release of version 7.6 |
+| OpenBSD 7.4 | *unsupported*  |                        |                        |
+| OpenBSD 7.3 | *unsupported*  |                        |                        |
+| OpenBSD 7.2 | *unsupported*  |                        |                        |
+| OpenBSD 7.1 | *unsupported*  |                        |                        |
 | OpenBSD 7.0 | *unsupported*  |                        |                        |
 | OpenBSD 6.9 | *unsupported*  |                        |                        |
 | OpenBSD 6.8 | *unsupported*  |                        |                        |
@@ -119,12 +123,13 @@ The latest OpenBSD release is supported, but it isn't a primary platform.
 
 The latest NetBSD release is supported, but it isn't a primary platform.
 
-| System     | Support Status | Primary platform until | Supported until        |
-| ---------- | -------------- | ---------------------- | ---------------------- |
-| NetBSD 9.2 | supported      |                        | release of version 9.3 |
-| NetBSD 9.1 | *unsupported*  |                        |                        |
-| NetBSD 9.0 | *unsupported*  |                        |                        |
-| NetBSD 8.2 | *unsupported*  |                        |                        |
+| System      | Support Status | Primary platform until | Supported until         |
+| ----------- | -------------- | ---------------------- | ----------------------- |
+| NetBSD 10.0 | supported      |                        | release of version 10.1 |
+| NetBSD 9.3  | *unsupported*  |                        |                         |
+| NetBSD 9.2  | *unsupported*  |                        |                         |
+| NetBSD 9.1  | *unsupported*  |                        |                         |
+| NetBSD 9.0  | *unsupported*  |                        |                         |
 
 ## Raspbian
 
