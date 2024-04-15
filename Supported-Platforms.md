@@ -17,11 +17,11 @@ Older (obsolete stable releases other than oldstable), or newer (testing, unstab
 | System               | Support Status | Primary platform until | Supported until       |
 | -------------------- | -------------- | ---------------------- | --------------------- |
 | Debian "sid"         | *unsupported*  |                        |                       |
-| Debian 12 "bookworm" | *unknown*      |                        |                       |
-| Debian 11 "bullseye" | **primary**    | release of version 12  | release of version 13 |
-| Debian 10 "buster"   | supported      |                        | release of version 12 |
+| Debian 13 "trixie"   | *unknown*      |                        |                       |
+| Debian 12 "bookworm" | **primary**    | release of version 13  | release of version 14 |
+| Debian 11 "bullseye" | supported      |                        | release of version 13 |
+| Debian 10 "buster"   | *unsupported*  |                        |                       |
 | Debian 9 "stretch"   | *unsupported*  |                        |                       |
-| Debian 8 "jessie"    | *unsupported*  |                        |                       |
 
 ## CentOS and Red Hat Enterprise Linux
 
