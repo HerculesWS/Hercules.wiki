@@ -198,15 +198,13 @@ Support for more than three versions of Visual Studio won't be guaranteed in any
 
 | Version                          | Support Status | Primary platform until       | Supported until               |
 | -------------------------------- | -------------- | ---------------------------- | ----------------------------- |
-| Visual Studio 2022 Version 17.2  | **primary**    | next release                 | 2032-01-13 or next 3 releases |
-| Visual Studio 2022 Version 17.1  | *unsupported*  |                              |                               |
+| Visual Studio 2022 Version 17.8  | **primary**    | next release                 | 2025-07-08 or next 3 releases |
+| Visual Studio 2022 Version 17.6  | supported      |                              | 2025-01-14                    |
+| Visual Studio 2022 Version 17.4  | supported      |                              | 2024-07-09                    |
+| Visual Studio 2022 Version 17.2  | *unsupported*  |                              |                               |
 | Visual Studio 2022 Version 17.0  | *unsupported*  |                              |                               |
-| Visual Studio 2019 Version 16.11 | supported      |                              | 2029-04-10 or next 3 releases |
+| Visual Studio 2019 Version 16.11 | *unsupported*  |                              |                               |
 | Visual Studio 2019 Version 16.9  | *unsupported*  |                              |                               |
 | Visual Studio 2019 Version 16.0  | *unsupported*  |                              |                               |
-| Visual Studio 2017 Version 15.9  | supported      |                              | 2027-04-13 or next 3 releases |
+| Visual Studio 2017 Version 15.9  | *unsupported*  |                              |                               |
 | Visual Studio 2017 Version 15.0  | *unsupported*  |                              |                               |
-| Visual Studio 2015 Update 3      | *unsupported*  |                              |                               |
-| Visual Studio 2015               | *unsupported*  |                              |                               |
-| Visual Studio 2013 Update 5      | *unsupported*  |                              |                               |
-| Visual Studio 2013               | *unsupported*  |                              |                               |
