@@ -164,26 +164,18 @@ In general, running Hercules on Windows on a production server is not recommende
 
 | System                     | Support Status | Primary platform until | Supported until         |
 | -------------------------- | -------------- | ---------------------- | ----------------------- |
-| Windows Server 2022        | supported      | 2026-10-13             | 2031-10-14              |
-| Windows Server v.20H2      | *unsupported*  |                        |                         |
-| Windows Server v.2004      | *unsupported*  |                        |                         |
-| Windows Server v.1909      | *unsupported*  |                        |                         |
-| Windows Server v.1903      | *unsupported*  |                        |                         |
+| Windows Server 2022        | supported      |                        | 2031-10-14              |
 | Windows Server 2019        | supported      |                        | 2029-01-09              |
-| Windows Server v.1809      | *unsupported*  |                        |                         |
 | Windows Server 2016        | supported      |                        | 2027-01-12              |
-| Windows Server 2012 R2     | supported      |                        | 2023-10-10              |
-| Windows Server 2012        | supported      |                        | 2023-10-10              |
-| Windows Server 2008 R2 SP1 | *unsupported*  |                        |                         |
-| Windows Server 2008 R2     | *unsupported*  |                        |                         |
-| Windows Server 2008 SP2    | *unsupported*  |                        |                         |
-| Windows Server 2008        | *unsupported*  |                        |                         |
-| Windows 11 v.22H2          | *unknown*      |                        | 24 months since release |
-| Windows 11 v.21H2          | **primary**    | next update            | 2023-10-10              |
+| Windows Server 2012 R2     | *unsupported*  |                        |                         |
+| Windows Server 2012        | *unsupported*  |                        |                         |
+| Windows 11 v.23H2          | **primary**    | next update            | 2025-11-11              |
+| Windows 11 v.22H2          | supported      |                        | 2024-10-08              |
+| Windows 11 v.21H2          | *unsupported*  |                        |                         |
 | Windows 10 (latest)        | supported      |                        | 2025-10-14              |
-| Windows 10 v.22H2          | *unknown*      |                        | 18 months since release |
-| Windows 10 v.21H2          | supported      |                        | 2023-06-13              |
-| Windows 10 v.21H1          | supported      |                        | 2022-12-13              |
+| Windows 10 v.22H2          | supported      |                        | 2025-10-14              |
+| Windows 10 v.21H2          | *unsupported*  |                        |                         |
+| Windows 10 v.21H1          | *unsupported*  |                        |                         |
 | Windows 10 v.20H2          | *unsupported*  |                        |                         |
 | Windows 10 v.2004          | *unsupported*  |                        |                         |
 | Windows 10 v.1909          | *unsupported*  |                        |                         |
@@ -195,11 +187,9 @@ In general, running Hercules on Windows on a production server is not recommende
 | Windows 10 v.1607          | *unsupported*  |                        |                         |
 | Windows 10 v.1511          | *unsupported*  |                        |                         |
 | Windows 10 v.1507          | *unsupported*  |                        |                         |
-| Windows 8.1                | *unsupported*  |                        | 2023-01-10              |
+| Windows 8.1                | *unsupported*  |                        |                         |
 | Windows 8                  | *unsupported*  |                        |                         |
-| Windows 7 SP1              | *unsupported*  |                        |                         |
-| Windows Vista SP2          | *unsupported*  |                        |                         |
-| Windows XP SP3             | *unsupported*  |                        |                         |
+
 
 ### Visual Studio
 
