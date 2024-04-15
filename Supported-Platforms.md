@@ -64,18 +64,20 @@ Gentoo is a rolling release, and has no versions. The stable branch is a primary
 
 The latest FreeBSD release is a primary platform. The previous release is supported, but only for as long as it is supported upstream. Any older versions are unsupported.
 
-| System        | Support Status  | Primary platform until | Supported until                                       |
-| ------------- | --------------- | ---------------------- | ----------------------------------------------------- |
-| FreeBSD 13.x  | **primary** (1) | release of version 14  | last 13.x release + 2 years, or release of version 15 |
-| FreeBSD 13.1  | **primary**     | release of version 14  | 13.2 release + 3 months, or release of version 15     |
-| FreeBSD 13.0  | *unsupported*   |                        |                                                       |
-| FreeBSD 12.x  | supported (1)   |                        | last 12.x release + 2 years, or release of version 14 |
-| FreeBSD 12.3  | supported       |                        | December 2023 (expected), or release of version 14    |
-| FreeBSD 12.2  | *unsupported*   |                        |                                                       |
-| FreeBSD 12.1  | *unsupported*   |                        |                                                       |
-| FreeBSD 12.0  | *unsupported*   |                        |                                                       |
-| FreeBSD 11.x  | *unsupported*   |                        |                                                       |
-| FreeBSD 11.2  | *unsupported*   |                        |                                                       |
+| System        | Support Status  | Primary platform until | Supported until                                               |
+| ------------- | --------------- | ---------------------- | ------------------------------------------------------------- |
+| FreeBSD 14.x  | **primary** (1) | release of version 15  | last 14.x release + 2 years, or release of version 16         |
+| FreeBSD 14.0  | **primary**     | release of version 15  | 14.1 release + 3 months, or release of version 16             |
+| FreeBSD 13.x  | supported (1)   |                        | last 13.x release + 2 years, or release of version 15         |
+| FreeBSD 13.3  | supported       |                        | April 2026, 13.4 release + 3 months, or release of version 15 |
+| FreeBSD 13.2  | *unsupported*   |                        |                                                               |
+| FreeBSD 13.1  | *unsupported*   |                        |                                                               |
+| FreeBSD 13.0  | *unsupported*   |                        |                                                               |
+| FreeBSD 12.x  | *unsupported*   |                        |                                                               |
+| FreeBSD 12.3  | *unsupported*   |                        |                                                               |
+| FreeBSD 12.2  | *unsupported*   |                        |                                                               |
+| FreeBSD 12.1  | *unsupported*   |                        |                                                               |
+| FreeBSD 12.0  | *unsupported*   |                        |                                                               |
 
 (1): version 'y.x' refers to the latest release in the 'y' branch.
 
