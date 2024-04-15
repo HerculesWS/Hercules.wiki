@@ -37,18 +37,17 @@ CentOS is supported for versions that have upstream support. CentOS 8 will be th
 
 The latest LTS version is a primary platform. The latest version -- if not an LTS version -- is a supported platform. The previous LTS version is a supported platform for 6 months after the next version is released. Older versions are unsupported.
 
-| System                         | Support Status    | Primary platform until  | Supported until         |
-| ------------------------------ | ----------------- | ----------------------- | ----------------------- |
-| Ubuntu 22.10 Kinetic Kudu      | *unknown*         |                         |                         |
-| Ubuntu 22.04 Jammy Jellyfish   | **primary**       | April 2024 (rel. 24.04) | October 2024            |
-| Ubuntu 21.10 Impish Indri      | *unsupported*     |                         |                         |
-| Ubuntu 21.04 Hirsute Hippo     | *unsupported*     |                         |                         |
-| Ubuntu 20.10 Groovy Gorilla    | *unsupported*     |                         |                         |
-| Ubuntu 20.04 Focal Fossa       | supported         |                         | October 2022            |
-| Ubuntu 19.10 Eoan Ermine       | *unsupported*     |                         |                         |
-| Ubuntu 19.04 Disco Dingo       | *unsupported*     |                         |                         | 
-| Ubuntu 18.10 Cosmic Cuttlefish | *unsupported*     |                         |                         |
-| Ubuntu 18.04 Bionic Beaver     | *unsupported*     |                         |                         |
+| System                             | Support Status    | Primary platform until  | Supported until         |
+| ---------------------------------- | ----------------- | ----------------------- | ----------------------- |
+| Ubuntu 24.04 Noble Numbat (LTS)    | *unknown*         |                         |                         |
+| Ubuntu 23.10 Mantic Minotaur       | *unsupported*     |                         |                         |
+| Ubuntu 23.04 Lunar Lobster         | *unsupported*     |                         |                         |
+| Ubuntu 22.10 Kinetic Kudu          | *unsupported*     |                         |                         |
+| Ubuntu 22.04 Jammy Jellyfish (LTS) | **primary**       | April 2024 (rel. 24.04) | October 2024            |
+| Ubuntu 21.10 Impish Indri          | *unsupported*     |                         |                         |
+| Ubuntu 21.04 Hirsute Hippo         | *unsupported*     |                         |                         |
+| Ubuntu 20.10 Groovy Gorilla        | *unsupported*     |                         |                         |
+| Ubuntu 20.04 Focal Fossa (LTS)     | *unsupported*     |                         |                         |
 
 ## Gentoo
 
