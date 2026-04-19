@@ -11,15 +11,15 @@ Hercules guarantees a different level of compatibility with each of the platform
 
 ## Debian Linux
 
-The current stable distribution (currently version 10 'buster') is a primary platform, while the oldstable (currently version 9 'stretch') gets gradually phased out from primary to supported.
+The current stable distribution (currently version 13 'trixie') is a primary platform, while the oldstable (currently version 12 'bookworm') gets gradually phased out from primary to supported.
 Older (obsolete stable releases other than oldstable), or newer (testing, unstable) releases are unsupported.
 
 | System               | Support Status | Primary platform until | Supported until       |
 | -------------------- | -------------- | ---------------------- | --------------------- |
 | Debian "sid"         | *unsupported*  |                        |                       |
-| Debian 13 "trixie"   | *unknown*      |                        |                       |
-| Debian 12 "bookworm" | **primary**    | release of version 13  | release of version 14 |
-| Debian 11 "bullseye" | supported      |                        | release of version 13 |
+| Debian 13 "trixie"   | **primary**    | release of version 14  | release of version 16 |
+| Debian 12 "bookworm" | *supported*    |                        | release of version 14 |
+| Debian 11 "bullseye" | *unsupported*  |                        |                       |
 | Debian 10 "buster"   | *unsupported*  |                        |                       |
 | Debian 9 "stretch"   | *unsupported*  |                        |                       |
 
@@ -27,11 +27,11 @@ Older (obsolete stable releases other than oldstable), or newer (testing, unstab
 
 CentOS is supported for versions that have upstream support. CentOS 8 will be the last supported version, after which only CentOS Stream will be supported. Continued support for matching RHEL versions cannot be guaranteed past that point.
 
-| System   | Support Status | Primary platform until | Supported until   |
-| -------- | -------------- | ---------------------- | ----------------- |
-| CentOS Stream | supported |                        | (rolling release) |
-| CentOS 8 | *unsupported*  |                        |                   |
-| RHEL 8   | *unsupported*  |                        |                   |
+| System        | Support Status      | Primary platform until | Supported until   |
+| ------------- | ------------------- | ---------------------- | ----------------- |
+| CentOS Stream | supported           |                        | (rolling release) |
+| CentOS 8      | *unsupported*       |                        |                   |
+| RHEL 8        | *unsupported*       |                        |                   |
 
 ## Ubuntu Server
 
@@ -39,11 +39,13 @@ The latest LTS version is a primary platform. The latest version -- if not an LT
 
 | System                             | Support Status    | Primary platform until  | Supported until         |
 | ---------------------------------- | ----------------- | ----------------------- | ----------------------- |
-| Ubuntu 24.04 Noble Numbat (LTS)    | *unknown*         |                         |                         |
+| Ubuntu 26.04 Resolute Raccoon      | *unknown*         | April 2028 (rel. 28.04) | October 2028            |
+| Ubuntu 25.10 Questing Quokka       | *supported*       |                         | release of next non-LTS |
+| Ubuntu 24.04 Noble Numbat (LTS)    | **primary**       | April 2026 (rel. 26.04) | October 2026            |
 | Ubuntu 23.10 Mantic Minotaur       | *unsupported*     |                         |                         |
 | Ubuntu 23.04 Lunar Lobster         | *unsupported*     |                         |                         |
 | Ubuntu 22.10 Kinetic Kudu          | *unsupported*     |                         |                         |
-| Ubuntu 22.04 Jammy Jellyfish (LTS) | **primary**       | April 2024 (rel. 24.04) | October 2024            |
+| Ubuntu 22.04 Jammy Jellyfish (LTS) | *unsupported*     | April 2024 (rel. 24.04) | October 2024            |
 | Ubuntu 21.10 Impish Indri          | *unsupported*     |                         |                         |
 | Ubuntu 21.04 Hirsute Hippo         | *unsupported*     |                         |                         |
 | Ubuntu 20.10 Groovy Gorilla        | *unsupported*     |                         |                         |
@@ -66,10 +68,17 @@ The latest FreeBSD release is a primary platform. The previous release is suppor
 
 | System        | Support Status  | Primary platform until | Supported until                                               |
 | ------------- | --------------- | ---------------------- | ------------------------------------------------------------- |
-| FreeBSD 14.x  | **primary** (1) | release of version 15  | last 14.x release + 2 years, or release of version 16         |
-| FreeBSD 14.0  | **primary**     | release of version 15  | 14.1 release + 3 months, or release of version 16             |
-| FreeBSD 13.x  | supported (1)   |                        | last 13.x release + 2 years, or release of version 15         |
-| FreeBSD 13.3  | supported       |                        | April 2026, 13.4 release + 3 months, or release of version 15 |
+| FreeBSD 15.x  | **primary** (1) | release of version 16  | last 14.x release + 2 years, or release of version 17         |
+| FreeBSD 15.0  | **primary**     | release of version 15.1| 15.1 release + 3 months, or release of version 17             |
+| FreeBSD 14.x  | *supported*     | release of version 15  | last 14.x release + 2 years, or release of version 16         |
+| FreeBSD 14.4  | *supported*     | release of version 14.5| 14.5 release + 3 months, or release of version 16             |
+| FreeBSD 14.2  | *unsupported*   | release of version 14.3| 14.3 release + 3 months, or release of version 16             |
+| FreeBSD 14.1  | *unsupported*   | release of version 14.2| 14.2 release + 3 months, or release of version 16             |
+| FreeBSD 14.0  | *unsupported*   | release of version 14.1| 14.1 release + 3 months, or release of version 16             |
+| FreeBSD 13.x  | *unsupported*   |                        | last 13.x release + 2 years, or release of version 15         |
+| FreeBSD 13.5  | *unsupported*   |                        | April 2026, 13.6 release + 3 months, or release of version 15 |
+| FreeBSD 13.4  | *unsupported*   |                        |                                                               |
+| FreeBSD 13.3  | *unsupported*   |                        |                                                               |
 | FreeBSD 13.2  | *unsupported*   |                        |                                                               |
 | FreeBSD 13.1  | *unsupported*   |                        |                                                               |
 | FreeBSD 13.0  | *unsupported*   |                        |                                                               |
@@ -87,11 +96,15 @@ The last version of macOS is a primary platform, assuming the latest version of 
 
 | System                      | Support Status | Primary platform until   | Supported until                   |
 | --------------------------- | -------------- | ------------------------ | --------------------------------- |
-| macOS 14 Sonoma (x86_64)    | **primary**    | release of version 15    | release of version 17 (estimated) |
+| macOS 26 Sequoia (x86_64)   | **primary**    | release of version 27    | release of version 28 (estimated) |
+| macOS 26 Sequoia (aarch64)  | *unknown*      |                          |                                   |
+| macOS 15 Sequoia (x86_64)   | *supported*    | release of version 26    | release of version 27 (estimated) |
+| macOS 15 Sequoia (aarch64)  | *unknown*      |                          |                                   |
+| macOS 14 Sonoma (x86_64)    | *supported*    | release of version 15    | release of version 17 (estimated) |
 | macOS 14 Sonoma (aarch64)   | *unknown*      |                          |                                   |
-| macOS 13 Ventura (x86_64)   | supported      |                          | release of version 16 (estimated) |
+| macOS 13 Ventura (x86_64)   | *unsupported*  |                          | release of version 16 (estimated) |
 | macOS 13 Ventura (aarch64)  | *unknown*      |                          |                                   |
-| macOS 12 Monterey (x86_64)  | supported      |                          | release of version 15 (estimated) |
+| macOS 12 Monterey (x86_64)  | *unsupported*  |                          |                                   |
 | macOS 12 Monterey (aarch64) | *unknown*      |                          |                                   |
 | macOS 11 Big Sur (x86_64)   | *unsupported*  |                          |                                   |
 | macOS 11 Big Sur (aarch64)  | *unsupported*  |                          |                                   |
@@ -102,7 +115,10 @@ The latest OpenBSD release is supported, but it isn't a primary platform.
 
 | System      | Support Status | Primary platform until | Supported until        |
 | ----------- | -------------- | ---------------------- | ---------------------- |
-| OpenBSD 7.5 | supported      |                        | release of version 7.6 |
+| OpenBSD 7.8 | *supported*  |                          | release of version 7.9 |
+| OpenBSD 7.7 | *unsupported*  |                        | release of version 7.8 |
+| OpenBSD 7.6 | *unsupported*  |                        | release of version 7.7 |
+| OpenBSD 7.5 | *unsupported*  |                        | release of version 7.6 |
 | OpenBSD 7.4 | *unsupported*  |                        |                        |
 | OpenBSD 7.3 | *unsupported*  |                        |                        |
 | OpenBSD 7.2 | *unsupported*  |                        |                        |
@@ -125,7 +141,8 @@ The latest NetBSD release is supported, but it isn't a primary platform.
 
 | System      | Support Status | Primary platform until | Supported until         |
 | ----------- | -------------- | ---------------------- | ----------------------- |
-| NetBSD 10.0 | supported      |                        | release of version 10.1 |
+| NetBSD 10.1 | supported      |                        | release of version 10.2 |
+| NetBSD 10.0 | *unsupported*  |                        | release of version 10.1 |
 | NetBSD 9.3  | *unsupported*  |                        |                         |
 | NetBSD 9.2  | *unsupported*  |                        |                         |
 | NetBSD 9.1  | *unsupported*  |                        |                         |
@@ -137,7 +154,8 @@ Hercules runs on the Raspberry Pi, and was tested on Raspberry Pi OS. The latest
 
 | System                      | Support Status | Primary platform until | Supported until       |
 | --------------------------- | -------------- | ---------------------- | --------------------- |
-| Raspberry Pi OS 12 Bookworm | supported      |                        | release of version 13 |
+| Raspberry Pi OS 13 Trixie   | supported      |                        | release of version 14 |
+| Raspberry Pi OS 12 Bookworm | *unsupported*  |                        | release of version 13 |
 | Raspberry Pi OS 11 Bullseye | *unsupported*  |                        |                       |
 | Raspberry Pi OS 10 Buster   | *unsupported*  |                        |                       |
 | Raspbian 9 Stretch          | *unsupported*  |                        |                       |
