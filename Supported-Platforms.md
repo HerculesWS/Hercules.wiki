@@ -17,7 +17,7 @@ Older (obsolete stable releases other than oldstable), or newer (testing, unstab
 | System               | Support Status | Primary platform until | Supported until       |
 | -------------------- | -------------- | ---------------------- | --------------------- |
 | Debian "sid"         | *unsupported*  |                        |                       |
-| Debian 13 "trixie"   | **primary**    | release of version 14  | release of version 16 |
+| Debian 13 "trixie"   | **primary**    | release of version 14  | release of version 15 |
 | Debian 12 "bookworm" | *supported*    |                        | release of version 14 |
 | Debian 11 "bullseye" | *unsupported*  |                        |                       |
 | Debian 10 "buster"   | *unsupported*  |                        |                       |
