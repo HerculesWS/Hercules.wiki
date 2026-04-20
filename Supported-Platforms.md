@@ -96,8 +96,8 @@ The last version of macOS is a primary platform, assuming the latest version of 
 
 | System                      | Support Status | Primary platform until   | Supported until                   |
 | --------------------------- | -------------- | ------------------------ | --------------------------------- |
-| macOS 26 Sequoia (x86_64)   | **primary**    | release of version 27    | release of version 28 (estimated) |
-| macOS 26 Sequoia (aarch64)  | *unknown*      |                          |                                   |
+| macOS 26 Tahoe (x86_64)     | *unknown*      |                          | release of version 28 (estimated) |
+| macOS 26 Tahoe (aarch64)    | *unknown*      |                          |                                   |
 | macOS 15 Sequoia (x86_64)   | *supported*    | release of version 26    | release of version 27 (estimated) |
 | macOS 15 Sequoia (aarch64)  | *unknown*      |                          |                                   |
 | macOS 14 Sonoma (x86_64)    | *supported*    | release of version 15    | release of version 17 (estimated) |
