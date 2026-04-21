@@ -208,21 +208,25 @@ In general, running Hercules on Windows on a production server is not recommende
 | Windows 8.1                | *unsupported*  |                        |                         |
 | Windows 8                  | *unsupported*  |                        |                         |
 
+## Software
 
-### Visual Studio
+### Compilers
 
-Visual Studio versions are also subject to platform support status. The latest version of Visual Studio (unless there are existing issues) is the primary platform, while older versions are supported at the discretion of the development team and may become unsupported as soon as they are out of their Mainstream Support period.
-Support for more than three versions of Visual Studio won't be guaranteed in any case. As such, when a new version is released, the currently oldest supported version may be dropped.
+We support compilers included by default in our supported platforms for as long as those platforms are supported. We do some best effort to support older compilers as long as they support the libraries and standards we depend on. latest compilers are also supported by default unless otherwise stated we'd fix builds for them as needed as long as it doesn't conflict with older compilers that we still support.
 
-| Version                          | Support Status | Primary platform until       | Supported until               |
-| -------------------------------- | -------------- | ---------------------------- | ----------------------------- |
-| Visual Studio 2022 Version 17.8  | **primary**    | next release                 | 2025-07-08 or next 3 releases |
-| Visual Studio 2022 Version 17.6  | supported      |                              | 2025-01-14                    |
-| Visual Studio 2022 Version 17.4  | supported      |                              | 2024-07-09                    |
-| Visual Studio 2022 Version 17.2  | *unsupported*  |                              |                               |
-| Visual Studio 2022 Version 17.0  | *unsupported*  |                              |                               |
-| Visual Studio 2019 Version 16.11 | *unsupported*  |                              |                               |
-| Visual Studio 2019 Version 16.9  | *unsupported*  |                              |                               |
-| Visual Studio 2019 Version 16.0  | *unsupported*  |                              |                               |
-| Visual Studio 2017 Version 15.9  | *unsupported*  |                              |                               |
-| Visual Studio 2017 Version 15.0  | *unsupported*  |                              |                               |
+| Compiler                         | Support status | Supported versions          |
+| -------------------------------- | -------------- | --------------------------- |
+| GCC                              | *supported*    | Minimum: 14 Maximum: latest |
+| Clang                            | *supported*    | Minimum: 15 Maximum: latest |
+| MSVC (Microsoft Visual Compiler) | *unsupported*  |                             |
+
+### Database
+
+We support MariaDB which is included by default in all of our platforms as the drop-in replacement of MySQL, while hercules may work fine with MySQL we only test and aim to support MariaDB. Fixing issues with MySQL servers are done on best effort basis.
+We currently test against versions provided by default on our supported platforms, latest version is also supported unless otherwise stated and we'd implement fixes to support it unless it conflicts with an older version sill supported.
+
+| Database Provider | Support status | Supported versions             |
+| ----------------- | -------------- | ------------------------------ |
+| MariaDB           | *supported*    | Minimum: 10.11 Maximum: latest |
+| MySQL             | *unsupported*  |                                |
+
