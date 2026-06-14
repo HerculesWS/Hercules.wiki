@@ -3,13 +3,13 @@ management of the OS you are attempting to run Hercules on. (Or use Google to se
 
 # System Requirements
 
-Hercules runs on variety of 32-bit and 64-bit operating systems, including Windows, Linux and Unix. Hardware requirements are ones of typical server environment, whether virtual or dedicated
+Hercules runs on a variety of 32-bit and 64-bit operating systems, including Windows, Linux and Unix. Hardware requirements are ones of typical server environment, whether virtual or dedicated.
 
-Hercules may also work on ARM64 and Apple Silicon although not officially supported
+Hercules primarily works on x86/x86_64 processors, but it may also work on ARM64 and Apple Silicon, although not officially supported.
 
 # Software Requirements
 
-To run Hercules, the following software must be installed on the machine that will run Hercules:
+To run Hercules, the following software must be installed on the machine:
 
 ## Linux and Unix based systems
 
@@ -18,7 +18,7 @@ The following software is necessary to build Hercules
 - you preferred build tools like gmake, make or ninja
 - python3
 - python3 virtual environment plugin
-- you preferred compiler either gcc or clang, in-case of gcc also g++ shall be installed.
+- you preferred C++ compiler (gcc/g++ or clang/clang++).
 
 on Debian based distros you may easily install all of the required packages using either of the following commands depends on which compiler you prefer
 
@@ -41,7 +41,7 @@ The following software is necessary to build Hercules
     - MSVC v143 - VS 2022 C++ x64/x86 build tools
     - Windows 11 SDK
 - cmake
-- ninja
+- ninja (strongly recommended)
 - python3
 
 you can easily install cmake, ninja and python3 on windows using the `winget` package manager on windows using the following command in an elevated powershell.
@@ -101,12 +101,12 @@ with cmake we now expect to have a build directory and install directory for the
         - install directory where server executables, plugins and built dependencies are installed and ran from
 ```
 
-our cmake also comes with the same options that were provided through `./configure` to pass an option to cmake add a new argument starting with `-D` following by option name and value for example `-DPACKETVER=20200101` to set `PACKETVER` option to `20200101`.
+our cmake scripts also come with the same options that were provided through `./configure` to pass an option to cmake add a new argument starting with `-D` following by option name and value for example `-DPACKETVER=20200101` to set `PACKETVER` option to `20200101`.
 
 The following table contains full options list for cmake:
 | Option                     | Description                                                                        | Default value                                                 |
 | -------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| MEMORY_MANAGER             | memory managers: none, builtin, memwatch, dmalloc, gcollect, bcheck                | builtin                                                       |
+| MEMORY_MANAGER             | memory managers: none, builtin, memwatch, dmalloc, gcollect, bcheck                | `builtin`                                                     |
 | PACKETVER                  | Sets the PACKETVER define. (see src/common/mmo.h)                                  |                                                               |
 | CASHSHOP_PREVIEW_PATCH     | Enable Nemo patch ExtendCashShopPreview.                                           | OFF                                                           |
 | OLD_CASHSHOP_PREVIEW_PATCH | Enable Nemo patch ExtendOldCashShopPreview.                                        | OFF                                                           |
@@ -122,24 +122,24 @@ The following table contains full options list for cmake:
 | ENABLE_LIBBACKTRACE        | Compiles with libbacktrace.                                                        | OFF on non-linux ON on linux                                  |
 | ENABLE_BUILDBOT            | Build bot specific code changes                                                    | OFF                                                           |
 | ENABLE_RDTSC               | Uses rdtsc as timing source                                                        | OFF                                                           |
-| ENABLE_PROFILER            | Profilers: none, gprof                                                             | none                                                          |
+| ENABLE_PROFILER            | Profilers: none, gprof                                                             | `none`                                                        |
 | ENABLE_RENEWAL             | Enable renewal                                                                     | ON                                                            |
 | ENABLE_LTO                 | Enables or Disables Linktime Code Optimization                                     | OFF                                                           |
 | ENABLE_SANITIZE            | Enables sanitizer.                                                                 | OFF                                                           |
 | ENABLE_WERROR              | Enables warning as error                                                           | OFF                                                           |
 | MAX_CONNECTIONS            | optionally set the maximum connections the core can handle                         | Without epoll enabled, default: 1024. With epol enabled: 3072 |
-| WITH_HTTP_PARSER           | select http parser. Allowed values: http-parser, llhttp                            | http-parser                                                   |
+| WITH_HTTP_PARSER           | select http parser. Allowed values: http-parser, llhttp                            | `http-parser`                                                 |
 | ENABLE_TESTING             | Enables compiling and running of tests                                             | OFF                                                           |
 | ENABLE_CLASSIC_AUTOSPELL   | Enables classic auto spell list                                                    | OFF                                                           |
 
 
-To configure cmake the first time with all default values you can run the following from Hercules root directory, you may pass `-G` option to define the preferred build tools in our case we will use ninja, and use the `-DCMAKE_BUILD_TYPE` option to decide if it's a `Release`, `Debug` or `RelWithDebInfo` build. generally speaking you want it `RelWithDebInfo` on production to aid a bit with debugging issues and `Debug` during development for best debugging capabilities.
+To configure cmake the first time with all default values you can run the following from Hercules root directory, you should pass `-G` option to define the preferred build tools in our case we will use ninja, and use the `-DCMAKE_BUILD_TYPE` option to decide if it's a `Release`, `Debug` or `RelWithDebInfo` build. generally speaking you want it `RelWithDebInfo` on production to aid a bit with debugging issues and `Debug` during development for best debugging capabilities.
 
 ```
 cmake -B build -S . -DCMAKE_PROJECT_TOP_LEVEL_INCLUDES=cmake_modules/conan_provider.cmake -DCMAKE_BUILD_TYPE=Release -G Ninja
 ```
 
-First run may take a long while which is okay, conan will be pulling decencies and compiling them for your system.
+First run may take a long while which is okay, conan will be pulling dependencies and compiling them for your system.
 
 # Building
 
