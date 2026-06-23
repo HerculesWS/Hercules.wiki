@@ -1,4 +1,5 @@
 - [[Supported Platforms]]
 - [[Coding Style]]
 - [[Bugtracker Labels]]
+- [[Building]]
 - [[Installation]]
