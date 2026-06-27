@@ -53,6 +53,44 @@ winget install Ninja-build.Ninja cmake python3
 
 Before we start building we need to setup a virtual environment for python and install conan2 this is our package manager for our C/C++ dependencies, by default we will have it saved to `.venv` directory in our root directory of hercules, this directory is ignored by default.
 
+## Preparing and entering environment (easy setup with helper script)
+
+### Easy setup on Windows using MSVC
+
+Open a PowerShell window into the cloned Hercules repository's root directory and run the following command:
+
+```
+.\setup_env.ps1
+```
+
+For information and to see the available options, use:
+
+```
+get-help .\setup_env.ps1 -detailed
+```
+
+The same command can be used to re-enter the dev environment to rebuild at a later time.
+
+### Easy setup on UNIX-like systems (Linux, macOS, BSD, Windows WSL) using gcc
+
+Open a shell (zsh, bash, dash, etc.), cd into the cloned Hercules repository's root directory and run the following command:
+
+```
+. ./setup_env.sh
+```
+
+For information and to see the available options, use:
+
+```
+. ./setup_env.sh --help
+```
+
+The same command can be used to re-enter the dev environment to rebuild at a later time.
+
+## Manual setup
+
+### Environment creation
+
 First run the following command in Hercules root directory
 ```
 python3 -m venv .venv
@@ -62,7 +100,7 @@ then activate the environment
 
 Unix-like
 ```
-source .venv/bin/activate
+. .venv/bin/activate
 ```
 
 Windows (Powershell)
@@ -80,7 +118,7 @@ Once your environment is activated, it's time to install conan.
 pip install conan
 ```
 
-# Running VS environment shell (Windows only)
+### Running VS environment shell (Windows only)
 
 Moving forward to compile on windows we need to use Visual Studio Native tools environment to run it search for `x64 Native Tools Command Prompt for VS 2022` under VS directory in start menu or through search feature, this will be done for 64bit builds if you wish for a 32bit bit build open `x86 Native Tools Command Prompt for VS 2022` instead then navigate to Hercules directory and enable python environment using the following command:
 
@@ -88,7 +126,7 @@ Moving forward to compile on windows we need to use Visual Studio Native tools e
 ".venv/Scripts/activate.bat"
 ```
 
-# Running CMake
+### Running CMake
 
 Usually you'd need to only run cmake once similar to how you used to run `./configure` only once to configure the build system, cmake does the same pretty much, it also runs conan for us to download any packages we need to build Hercules.
 
