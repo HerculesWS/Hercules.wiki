@@ -104,33 +104,36 @@ with cmake we now expect to have a build directory and install directory for the
 our cmake scripts also come with the same options that were provided through `./configure` to pass an option to cmake add a new argument starting with `-D` following by option name and value for example `-DPACKETVER=20200101` to set `PACKETVER` option to `20200101`.
 
 The following table contains full options list for cmake:
-| Option                     | Description                                                                        | Default value                                                 |
-| -------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| MEMORY_MANAGER             | memory managers: none, builtin, memwatch, dmalloc, gcollect, bcheck                | `builtin`                                                     |
-| PACKETVER                  | Sets the PACKETVER define. (see src/common/mmo.h)                                  |                                                               |
-| CASHSHOP_PREVIEW_PATCH     | Enable Nemo patch ExtendCashShopPreview.                                           | OFF                                                           |
-| OLD_CASHSHOP_PREVIEW_PATCH | Enable Nemo patch ExtendOldCashShopPreview.                                        | OFF                                                           |
-| ENABLE_PACKETVER_RE        | Sets or unsets the PACKETVER_RE define - see src/common/mmo.h                      | OFF                                                           |
-| ENABLE_PACKETVER_ZERO      | Sets or unsets the ENABLE_PACKETVER_ZERO define - see src/common/mmo.h             | OFF                                                           |
-| ENABLE_PACKETVER_AD        | Sets or unsets the ENABLE_PACKETVER_AD define - see src/common/mmo.h               | OFF                                                           |
-| ENABLE_PACKETVER_SAK       | Sets or unsets the ENABLE_PACKETVER_SAK define - see src/common/mmo.h              | OFF                                                           |
-| ENABLE_EPOLL               | use epoll(4) on Linux                                                              | OFF                                                           |
-| OBFUSCATIONKEY1            | Sets the first obfuscation key (ignored unless the other two are also specified)   |                                                               |
-| OBFUSCATIONKEY2            | Sets the second obfuscation key (ignored unless the other two are also specified)  |                                                               |
-| OBFUSCATIONKEY3            | Sets the third obfuscation key (ignored unless the other two are also specified)   |                                                               |
-| ENABLE_GDB                 | Compiles with gdb specific optimzations for better debugging.                      | OFF                                                           |
-| ENABLE_LIBBACKTRACE        | Compiles with libbacktrace.                                                        | OFF on non-linux ON on linux                                  |
-| ENABLE_BUILDBOT            | Build bot specific code changes                                                    | OFF                                                           |
-| ENABLE_RDTSC               | Uses rdtsc as timing source                                                        | OFF                                                           |
-| ENABLE_PROFILER            | Profilers: none, gprof                                                             | `none`                                                        |
-| ENABLE_RENEWAL             | Enable renewal                                                                     | ON                                                            |
-| ENABLE_LTO                 | Enables or Disables Linktime Code Optimization                                     | OFF                                                           |
-| ENABLE_SANITIZE            | Enables sanitizer.                                                                 | OFF                                                           |
-| ENABLE_WERROR              | Enables warning as error                                                           | OFF                                                           |
-| MAX_CONNECTIONS            | optionally set the maximum connections the core can handle                         | Without epoll enabled, default: 1024. With epol enabled: 3072 |
-| WITH_HTTP_PARSER           | select http parser. Allowed values: http-parser, llhttp                            | `http-parser`                                                 |
-| ENABLE_TESTING             | Enables compiling and running of tests                                             | OFF                                                           |
-| ENABLE_CLASSIC_AUTOSPELL   | Enables classic auto spell list                                                    | OFF                                                           |
+| Option                     | Description                                                                                                        | Default value                                                 |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------- |
+| MEMORY_MANAGER             | memory managers: `none`, `builtin`, `memwatch`, `dmalloc`, `gcollect`, `bcheck`                                    | `builtin`                                                     |
+| PACKETVER                  | Sets the PACKETVER define. (see `src/common/mmo.h`)                                                                |                                                               |
+| CASHSHOP_PREVIEW_PATCH     | Enable Nemo patch ExtendCashShopPreview.                                                                           | OFF                                                           |
+| OLD_CASHSHOP_PREVIEW_PATCH | Enable Nemo patch ExtendOldCashShopPreview.                                                                        | OFF                                                           |
+| ENABLE_PACKETVER_RE        | Sets or unsets the PACKETVER_RE define - see `src/common/mmo.h `                                                   | OFF                                                           |
+| ENABLE_PACKETVER_ZERO      | Sets or unsets the ENABLE_PACKETVER_ZERO define - see `src/common/mmo.h`                                           | OFF                                                           |
+| ENABLE_PACKETVER_AD        | Sets or unsets the ENABLE_PACKETVER_AD define - see `src/common/mmo.h`                                             | OFF                                                           |
+| ENABLE_PACKETVER_SAK       | Sets or unsets the ENABLE_PACKETVER_SAK define - see `src/common/mmo.h`                                            | OFF                                                           |
+| ENABLE_EPOLL               | use epoll(4) on Linux                                                                                              | OFF                                                           |
+| OBFUSCATIONKEY1            | Sets the first obfuscation key (ignored unless the other two are also specified)                                   |                                                               |
+| OBFUSCATIONKEY2            | Sets the second obfuscation key (ignored unless the other two are also specified)                                  |                                                               |
+| OBFUSCATIONKEY3            | Sets the third obfuscation key (ignored unless the other two are also specified)                                   |                                                               |
+| ENABLE_GDB                 | Compiles with gdb specific optimzations for better debugging.                                                      | OFF                                                           |
+| ENABLE_LIBBACKTRACE        | Compiles with libbacktrace.                                                                                        | OFF on non-linux ON on linux                                  |
+| ENABLE_BUILDBOT            | Build bot specific code changes                                                                                    | OFF                                                           |
+| ENABLE_RDTSC               | Uses rdtsc as timing source                                                                                        | OFF                                                           |
+| ENABLE_PROFILER            | Profilers: `none`, `gprof`                                                                                         | `none`                                                        |
+| ENABLE_RENEWAL             | Enable renewal                                                                                                     | ON                                                            |
+| ENABLE_LTO                 | Enables or Disables Link-time Code Optimization                                                                    | OFF                                                           |
+| ENABLE_SANITIZE            | Enables sanitizer.                                                                                                 | OFF                                                           |
+| ENABLE_WERROR              | Enables warning as error                                                                                           | OFF                                                           |
+| MAX_CONNECTIONS            | optionally set the maximum connections the core can handle                                                         | Without epoll enabled, default: 1024. With epol enabled: 3072 |
+| WITH_HTTP_PARSER           | select http parser. Allowed values: `http-parser`, `llhttp`                                                        | `http-parser`                                                 |
+| ENABLE_TESTING             | Enables compiling and running of tests                                                                             | OFF                                                           |
+| ENABLE_CLASSIC_AUTOSPELL   | Enables classic auto spell list                                                                                    | OFF                                                           |
+| ENABLE_ASAN_LEAKREPORT     | Uses AddressSanitizer to report memory leaks instead of the memory manager, requires memory manager to be disabled | OFF                                                           |
+| BUILD_PLUGINS              | Allows the build of plugins, if disabled plugins cmake files won't be loaded                                       | ON                                                            |
+| BUILD_HPMHOOKING           | Allows the build of HPM Hooking plugins, if disabled their targets won't be added to build targets                 | OFF                                                           |
 
 
 To configure cmake the first time with all default values you can run the following from Hercules root directory, you should pass `-G` option to define the preferred build tools in our case we will use ninja, and use the `-DCMAKE_BUILD_TYPE` option to decide if it's a `Release`, `Debug` or `RelWithDebInfo` build. generally speaking you want it `RelWithDebInfo` on production to aid a bit with debugging issues and `Debug` during development for best debugging capabilities.
